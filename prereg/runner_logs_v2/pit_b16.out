@@ -1,0 +1,101 @@
+02:35:41 start sd4v_s25m10_b16s0 (cap 3, floor 6144 MB, pid 505427)
+02:39:04 start sd4v_s25m03_b16s0 (cap 3, floor 6144 MB, pid 505734)
+02:39:15 done sd4v_s25m10_b16s0 rc 0
+02:42:28 start sd4v_s25m01_b16s0 (cap 3, floor 6144 MB, pid 506048)
+02:45:52 start sd4v_fv_b16s0 (cap 3, floor 6144 MB, pid 506282)
+02:46:02 done sd4v_s25m03_b16s0 rc 0
+02:49:16 start sd4v_f0_b16s0 (cap 3, floor 6144 MB, pid 506520)
+02:49:26 done sd4v_s25m01_b16s0 rc 0
+02:52:39 start sd4v_s25m10_b16s1 (cap 3, floor 6144 MB, pid 506904)
+02:52:50 done sd4v_fv_b16s0 rc 0
+02:52:50 done sd4v_f0_b16s0 rc 0
+02:56:03 start sd4v_s25m03_b16s1 (cap 3, floor 6144 MB, pid 507120)
+02:56:13 done sd4v_s25m10_b16s1 rc 0
+02:59:27 start sd4v_s25m01_b16s1 (cap 3, floor 6144 MB, pid 507340)
+03:02:51 start sd4v_fv_b16s1 (cap 3, floor 6144 MB, pid 507566)
+03:03:01 done sd4v_s25m03_b16s1 rc 0
+03:06:14 start sd4v_f0_b16s1 (cap 3, floor 6144 MB, pid 507969)
+03:06:25 done sd4v_s25m01_b16s1 rc 0
+03:09:38 start sd4v_s25m10_b16s2 (cap 3, floor 6144 MB, pid 508180)
+03:09:48 done sd4v_fv_b16s1 rc 0
+03:09:48 done sd4v_f0_b16s1 rc 0
+03:13:02 start sd4v_s25m03_b16s2 (cap 3, floor 6144 MB, pid 508546)
+03:13:12 done sd4v_s25m10_b16s2 rc 0
+03:16:26 start sd4v_s25m01_b16s2 (cap 3, floor 6144 MB, pid 509028)
+03:19:50 start sd4v_fv_b16s2 (cap 3, floor 6144 MB, pid 509367)
+03:20:00 done sd4v_s25m03_b16s2 rc 0
+03:23:13 start sd4v_f0_b16s2 (cap 3, floor 6144 MB, pid 509704)
+03:23:24 done sd4v_s25m01_b16s2 rc 0
+03:26:37 start sd4v_s25m10_b16s3 (cap 3, floor 6144 MB, pid 510065)
+03:26:47 done sd4v_fv_b16s2 rc 0
+03:26:47 done sd4v_f0_b16s2 rc 0
+03:30:01 start sd4v_s25m03_b16s3 (cap 3, floor 6144 MB, pid 510413)
+03:30:11 done sd4v_s25m10_b16s3 rc 0
+03:33:24 start sd4v_s25m01_b16s3 (cap 3, floor 6144 MB, pid 510756)
+03:33:39 start sd4v_fv_b16s3 (cap 3, floor 6144 MB, pid 510858)
+03:34:31 done sd4v_s25m03_b16s3 rc 0
+03:36:42 start sd4v_f0_b16s3 (cap 3, floor 6144 MB, pid 511170)
+03:38:17 done sd4v_f0_b16s3 rc 0
+03:39:24 start sd4v_s25m10_b16s4 (cap 3, floor 6144 MB, pid 511520)
+03:39:34 done sd4v_fv_b16s3 rc 0
+03:39:34 done sd4v_s25m01_b16s3 rc 0
+03:41:14 start sd4v_s25m03_b16s4 (cap 3, floor 6144 MB, pid 511996)
+03:44:06 start sd4v_s25m01_b16s4 (cap 3, floor 6144 MB, pid 512840)
+03:44:17 done sd4v_s25m10_b16s4 rc 0
+03:47:31 start sd4v_fv_b16s4 (cap 4, floor 6144 MB, pid 513590)
+03:47:41 done sd4v_s25m03_b16s4 rc 0
+03:50:55 start sd4v_f0_b16s4 (cap 4, floor 6144 MB, pid 514340)
+03:54:20 start sd4v_s25m10_b16s5 (cap 4, floor 6144 MB, pid 515083)
+03:54:30 done sd4v_fv_b16s4 rc 0
+03:54:30 done sd4v_f0_b16s4 rc 0
+03:54:30 done sd4v_s25m01_b16s4 rc 0
+03:57:44 start sd4v_s25m03_b16s5 (cap 4, floor 6144 MB, pid 515865)
+03:57:55 done sd4v_s25m10_b16s5 rc 0
+04:01:10 start sd4v_s25m01_b16s5 (cap 4, floor 6144 MB, pid 516619)
+04:05:06 start sd4v_fv_b16s5 (cap 3, floor 6144 MB, pid 517800)
+04:05:16 done sd4v_s25m03_b16s5 rc 0
+04:08:31 start sd4v_f0_b16s5 (cap 4, floor 6144 MB, pid 518528)
+04:08:41 done sd4v_s25m01_b16s5 rc 0
+04:11:55 start sd4v_s25m10_b16s6 (cap 4, floor 6144 MB, pid 519325)
+04:12:05 done sd4v_fv_b16s5 rc 0
+04:12:05 done sd4v_f0_b16s5 rc 0
+04:15:19 start sd4v_s25m03_b16s6 (cap 4, floor 6144 MB, pid 520209)
+04:15:29 done sd4v_s25m10_b16s6 rc 0
+04:18:43 start sd4v_s25m01_b16s6 (cap 4, floor 6144 MB, pid 521003)
+04:22:07 start sd4v_fv_b16s6 (cap 4, floor 6144 MB, pid 521775)
+04:22:17 done sd4v_s25m03_b16s6 rc 0
+04:25:31 start sd4v_f0_b16s6 (cap 4, floor 6144 MB, pid 522683)
+04:25:41 done sd4v_s25m01_b16s6 rc 0
+04:28:54 start sd4v_s25m10_b16s7 (cap 4, floor 6144 MB, pid 523471)
+04:29:05 done sd4v_fv_b16s6 rc 0
+04:29:05 done sd4v_f0_b16s6 rc 0
+04:32:18 start sd4v_s25m03_b16s7 (cap 4, floor 6144 MB, pid 524221)
+04:32:28 done sd4v_s25m10_b16s7 rc 0
+04:35:42 start sd4v_s25m01_b16s7 (cap 4, floor 6144 MB, pid 525073)
+04:39:06 start sd4v_fv_b16s7 (cap 4, floor 6144 MB, pid 525752)
+04:39:16 done sd4v_s25m03_b16s7 rc 0
+04:42:30 start sd4v_f0_b16s7 (cap 4, floor 6144 MB, pid 526508)
+04:42:40 done sd4v_s25m01_b16s7 rc 0
+04:45:54 start sd4v_s25m10_b16s8 (cap 4, floor 6144 MB, pid 527177)
+04:46:04 done sd4v_fv_b16s7 rc 0
+04:46:04 done sd4v_f0_b16s7 rc 0
+04:49:17 start sd4v_s25m03_b16s8 (cap 4, floor 6144 MB, pid 527870)
+04:49:28 done sd4v_s25m10_b16s8 rc 0
+04:52:41 start sd4v_s25m01_b16s8 (cap 4, floor 6144 MB, pid 528508)
+04:55:34 start sd4v_fv_b16s8 (cap 3, floor 6144 MB, pid 529278)
+04:55:44 done sd4v_s25m03_b16s8 rc 0
+04:55:48 start sd4v_f0_b16s8 (cap 3, floor 6144 MB, pid 529348)
+04:57:02 done sd4v_f0_b16s8 rc 0
+04:59:13 start sd4v_s25m10_b16s9 (cap 3, floor 6144 MB, pid 529666)
+04:59:23 done sd4v_s25m01_b16s8 rc 0
+05:02:37 start sd4v_s25m03_b16s9 (cap 3, floor 6144 MB, pid 529926)
+05:02:47 done sd4v_fv_b16s8 rc 0
+05:02:48 done sd4v_s25m10_b16s9 rc 0
+05:13:25 start sd4v_s25m01_b16s9 (cap 3, floor 6144 MB, pid 530870)
+05:13:35 done sd4v_s25m03_b16s9 rc 0
+05:13:39 start sd4v_fv_b16s9 (cap 3, floor 6144 MB, pid 530937)
+05:20:14 start sd4v_f0_b16s9 (cap 3, floor 6144 MB, pid 531684)
+05:20:24 done sd4v_fv_b16s9 rc 0
+05:20:24 done sd4v_s25m01_b16s9 rc 0
+05:21:07 done sd4v_f0_b16s9 rc 0
+05:21:07 queue runs/b16_queue_pit.json finished

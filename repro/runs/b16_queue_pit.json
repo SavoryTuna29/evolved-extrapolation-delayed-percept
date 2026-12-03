@@ -1,0 +1,1352 @@
+[
+{
+"out": "sd4v_s25m10_b16s0",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_s25m10",
+"--tag",
+"_b16s0",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_s25m03_b16s0",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_s25m03",
+"--tag",
+"_b16s0",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_s25m01_b16s0",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_s25m01",
+"--tag",
+"_b16s0",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_fv_b16s0",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_fv",
+"--tag",
+"_b16s0",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_f0_b16s0",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_f0",
+"--tag",
+"_b16s0",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_s25m10_b16s1",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_s25m10",
+"--tag",
+"_b16s1",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_s25m03_b16s1",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_s25m03",
+"--tag",
+"_b16s1",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_s25m01_b16s1",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_s25m01",
+"--tag",
+"_b16s1",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_fv_b16s1",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_fv",
+"--tag",
+"_b16s1",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_f0_b16s1",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_f0",
+"--tag",
+"_b16s1",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_s25m10_b16s2",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_s25m10",
+"--tag",
+"_b16s2",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_s25m03_b16s2",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_s25m03",
+"--tag",
+"_b16s2",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_s25m01_b16s2",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_s25m01",
+"--tag",
+"_b16s2",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_fv_b16s2",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_fv",
+"--tag",
+"_b16s2",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_f0_b16s2",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_f0",
+"--tag",
+"_b16s2",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_s25m10_b16s3",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_s25m10",
+"--tag",
+"_b16s3",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_s25m03_b16s3",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_s25m03",
+"--tag",
+"_b16s3",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_s25m01_b16s3",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_s25m01",
+"--tag",
+"_b16s3",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_fv_b16s3",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_fv",
+"--tag",
+"_b16s3",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_f0_b16s3",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_f0",
+"--tag",
+"_b16s3",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_s25m10_b16s4",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_s25m10",
+"--tag",
+"_b16s4",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_s25m03_b16s4",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_s25m03",
+"--tag",
+"_b16s4",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_s25m01_b16s4",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_s25m01",
+"--tag",
+"_b16s4",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_fv_b16s4",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_fv",
+"--tag",
+"_b16s4",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_f0_b16s4",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_f0",
+"--tag",
+"_b16s4",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_s25m10_b16s5",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_s25m10",
+"--tag",
+"_b16s5",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_s25m03_b16s5",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_s25m03",
+"--tag",
+"_b16s5",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_s25m01_b16s5",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_s25m01",
+"--tag",
+"_b16s5",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_fv_b16s5",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_fv",
+"--tag",
+"_b16s5",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_f0_b16s5",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_f0",
+"--tag",
+"_b16s5",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_s25m10_b16s6",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_s25m10",
+"--tag",
+"_b16s6",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_s25m03_b16s6",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_s25m03",
+"--tag",
+"_b16s6",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_s25m01_b16s6",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_s25m01",
+"--tag",
+"_b16s6",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_fv_b16s6",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_fv",
+"--tag",
+"_b16s6",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_f0_b16s6",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_f0",
+"--tag",
+"_b16s6",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_s25m10_b16s7",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_s25m10",
+"--tag",
+"_b16s7",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_s25m03_b16s7",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_s25m03",
+"--tag",
+"_b16s7",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_s25m01_b16s7",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_s25m01",
+"--tag",
+"_b16s7",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_fv_b16s7",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_fv",
+"--tag",
+"_b16s7",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_f0_b16s7",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_f0",
+"--tag",
+"_b16s7",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_s25m10_b16s8",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_s25m10",
+"--tag",
+"_b16s8",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_s25m03_b16s8",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_s25m03",
+"--tag",
+"_b16s8",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_s25m01_b16s8",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_s25m01",
+"--tag",
+"_b16s8",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_fv_b16s8",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_fv",
+"--tag",
+"_b16s8",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_f0_b16s8",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_f0",
+"--tag",
+"_b16s8",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_s25m10_b16s9",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_s25m10",
+"--tag",
+"_b16s9",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_s25m03_b16s9",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_s25m03",
+"--tag",
+"_b16s9",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_s25m01_b16s9",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_s25m01",
+"--tag",
+"_b16s9",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_fv_b16s9",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_fv",
+"--tag",
+"_b16s9",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4v_f0_b16s9",
+"script": "j2b8.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"sd4v_f0",
+"--tag",
+"_b16s9",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+}
+]

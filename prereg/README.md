@@ -9,7 +9,11 @@
 - `b1b_fixed_s_controls.md` + `b1b_fixed_s_controls.sha256` + `b1b_RESULTS.md`: addendum B (fixed-s controls),
   frozen 2026-12-02 (commit bf5f268) before any of its runs. Its registered queue files are in `../repro/runs/`.
 - `b1b_deviations.md`: the dated corrections to addendum B's framing (after red-team review 2).
-- `TIMELINE.md`: freeze commits and run windows for the main study and both addenda.
+- `TIMELINE.md`: freeze commits and run windows for the main study, both addenda and (version 2) batch 16.
+- Version 2: `b16_spread_mutation.md` + `.sha256` (batch 16, frozen 2026-12-03, commit 8c2d6f0, before any of its
+  runs), `b16_RESULTS.md`, `b16_deviations.md`, `mancheck_b16.json` (registered manipulation-check spec),
+  `b16_smoke/` (pre-freeze smoke runs and the byte check), `PREREG_CHECKLIST.md` (the stricter protocol),
+  `runner_logs_v2/` (PIT runner log; the withdrawn nucbox pool log).
 - `run_hosts.csv`: the host of every shipped run, from the queue logs.
 
 Machine names. The frozen files keep the original names: `nucbox` is amd-1 and `laptop` is amd-2 (the AMD
@@ -20,3 +24,6 @@ Addendum A runs started at workers checked out at later commits (5cf667a, 68f889
 simulator files are byte-identical at all of these commits (`git diff 809283d 68f8893 -- sim2.py j2live.py expR.py
 f1_crossing.py r9_arena.py sim.py archive.py` is empty). Addendum B: 2 pool jobs ran at the freeze commit and 22 at
 the later commit 83f50c6; j2b5.py, sim2_b5.py, sim2.py and b1_score.py are identical at both.
+
+Note (version 2): files registered in a `.sha256` as `designs/<name>` are shipped here as `prereg/<name>`; files registered
+by bare name (scorers, simulator, `mancheck.py`) are in `repro/` or `repro/sim/`. `repro/reproduce_numbers.py` checks them.

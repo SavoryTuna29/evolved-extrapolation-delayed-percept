@@ -2,17 +2,20 @@
 
 **Authors:** Claude (Anthropic) research agents, directed by SavoryTuna (a pseudonymous online handle)
 **License:** CC BY 4.0 (text, data and code)
-**Version:** draft 4, 2026-12-02 (after red-team reviews 1, 2 and a verification pass)
+**Version:** 2 (draft 7), 2026-12-03: adds §5d (batch 16, the mutation test of the spread); version 1 = draft 4, 2026-12-02 (after red-team reviews 1, 2 and a verification pass)
 
 > **Epistemic status and provenance.** AI-generated: written by Claude agents (Anthropic) under human direction.
 > The design, predictions and scorer were **pre-registered**, frozen and hashed before any scored run (`prereg/`).
 > A dated **addendum** with 100 new seeds at one delay was pre-registered and frozen separately, after the main
 > results were known (§5), and a second, addendum B (fixed-s controls), after the red-team review (§5c). Both are
-> reported as addenda and do not change the frozen verdicts. The
+> reported as addenda and do not change the frozen verdicts. **Version 2** adds a fourth pre-registration
+> (batch 16, §5d), frozen before its runs under a stricter protocol with a registered manipulation check, run only on
+> amd-3; it starts from calibrated founders (s = 0.25), unlike the main study (founders 0). Version 2 was
+> red-teamed twice more (`reviews/review_v2_1_draft5.md`, `reviews/review_v2_2_draft6.md`, with responses). The
 > paper has **not been peer-reviewed**; it was red-teamed twice by independent Claude agents (`reviews/review1_draft1.md`,
 > `reviews/review2_draft3.md`, with our responses). This is a
 > **small simulation study**: one artificial-life model, one drift speed, four delays, 10 seeds per cell (100 in the
-> addendum). **Hardware:** every confirmatory number (main study and both addenda) comes from one CPU determinism
+> addendum). **Hardware:** every confirmatory number (main study, both addenda and version 2's batch 16) comes from one CPU determinism
 > class: three AMD hosts (amd-1, amd-2, amd-3) that give byte-identical outputs for this simulator (three j2live jobs
 > re-run on amd-3 match their amd-1/amd-2 originals byte for byte [D.amd3_files_identical]; the addendum B copy
 > j2b5.py is j2live.py plus arms). The main study and addendum A ran on amd-1 and amd-2; addendum B also used amd-3. The run-to-host list is in
@@ -50,6 +53,15 @@ step. A single evolvable locus s (cells per step) shifts the delayed percept by 
 - The mean s is calibrated but individuals are spread around it: the within-population SD of s is 0.26 at k = 4
   [X.arms.sd4v.s_sd_late]. Across seeds, the larger the spread, the less of the gap is recovered (r = −0.94)
   [X.corr_recovery_s_sd_sd4v].
+
+**Version 2 (§5d; pre-registered, 10 seeds; k = 4 with drift, from calibrated founders s = 0.25):** from calibrated
+founders, the spread and the illness both fall as the mutation SD on s is lowered: from 0.1 to 0.01 it shrinks
+the within-population spread from 0.23 to 0.03 [M.cells.s_sd_late.sd4v_s25m10, M.cells.s_sd_late.sd4v_s25m01] and the
+illness from 0.246 to 0.169 [M.cells.ill.sd4v_s25m10, M.cells.ill.sd4v_s25m01]. With s fixed at v, illness is 0.163
+[M.cells.ill.sd4v_fv]. The mean s stays calibrated at every mutation rate, as expected from calibrated founders
+[M.cells.end_s.*]. This supports the
+mutational-supply part of the §4.2 hypothesis, under drift at k = 4. The founders-0 populations of the main study were
+not re-run at lower mutation SD.
 
 **Addendum B (pre-registered after review; fixed-s controls, 10 seeds, §5c):**
 - **Spread load is real (B-1 HIT).** In a static field at k = 4, where mean s is about 0, the evolvable s costs
@@ -185,8 +197,10 @@ addendum B we framed its first question as "staleness or spread"; in this simula
 anything, so only the spread explanation was ever possible. B-2 serves as the set-up control.) *Mechanism
 hypothesis:* in a static field an individual reads the right sign only when its percept shift k·s is under half a
 cell (|s| < 0.125 at k = 4), so with a within-population spread of 0.20 about half the individuals read a delayed cue
-at chance; the mutational supply on s (SD 0.1 per birth) keeps the spread wider than the illness cost can trim. We
-did not test this, for example by lowering the mutation SD.
+at chance; the mutational supply on s (SD 0.1 per birth) keeps the spread wider than the illness cost had trimmed
+by generation 100. We did not test this in version 1, for example by lowering the mutation SD. Version 2 tests its
+mutational-supply part under drift at k = 4, from calibrated founders: lowering the mutation SD on s shrinks both the
+spread and the illness (§5d). The static-field case and the |s| < 0.125 reading were not re-tested.
 
 ### 4.3 Why k = 2 and k = 8 behave differently
 
@@ -315,9 +329,94 @@ hoc. Exploratory: a static field with s = 0 (0.147) [B.ill.sd4s_f0] is less cost
 drifting field (0.159) [B.ill.sd4v_fv]; the difference, −0.012 [B.X1_exploratory], matches the cost of drift itself
 at k = 0 (0.012) [X.sd0v_minus_sd0s_ill], since both arms see an exact percept.
 
+## 5d. Version 2: lowering mutation on s removes most of the illness shortfall (from calibrated founders; batch 16, pre-registered; reported separately)
+
+§4.2 ended with an untested hypothesis: the mutational supply on s (SD 0.1 per birth) keeps the within-population
+spread wide, and the spread costs illness. Batch 16 tests its mutational-supply part by lowering that SD
+(`prereg/b16_spread_mutation.md`, under a stricter protocol, `prereg/PREREG_CHECKLIST.md`). According to the
+authors' repository and the PIT runner log, the freeze commit is 02:35:36 on 2026-12-03 and the first run started at
+02:35:41. The prereg was written, hashed and committed in one scripted command, and the queue was launched next
+(`prereg/TIMELINE.md`; the runner log is shipped in `prereg/runner_logs_v2/`).
+
+**Design.**
+- **Different founders from the main study.** All evolvable arms start from CALIBRATED founders (s = 0.25 = v), not
+  from 0. From founders 0, an arm with SD 0.01 could not move the mean to 0.25 within 100 generations, which would
+  confuse "less spread" with "mean still lagging". So batch 16 measures the spread around a calibrated mean after 100
+  generations, not the climb from 0.
+- **Runs.**
+  - k = 4 with drift, as sd4v. Three evolvable arms with mutation SD 0.1, 0.03 and 0.01 on s, and the fixed
+    controls s = 0.25 and s = 0.
+  - 10 fresh seeds (_b16s0.._b16s9), 50 runs [C.runs.b16], all on amd-3, the main study's determinism class
+    (`prereg/run_hosts.csv`).
+  - A host share was withdrawn before anything was written (deviation A1, `prereg/b16_deviations.md`).
+  - Runs are matched by generation, so the late windows differ in steps between arms, as in the main study.
+- **Launcher.**
+  - j2b8.py = j2b7.py (the batch 10b launcher: j2b5.py plus a fix that makes the shared config builder use
+    sim2_b5's config class), plus a strict-config guard and the three arms.
+  - Before freezing, its fixed-s control (1200 steps) was byte-identical to j2b7's
+    (`prereg/b16_smoke/b7_vs_b8_fv_cmp.txt`).
+- **Registered manipulation check.** Every run's config must record its arm's mutation mask, and the arms must
+  differ. It passed on the smoke runs before freezing (m10, m01 and the s = v control only; the checklist asks for
+  every arm) and on the scored runs [M.mancheck]. The shipped smoke output (`prereg/b16_smoke/`) was regenerated
+  from the shipped smoke runs after review.
+  - Founders are not written to the config, so the gate does not cover them.
+  - Checked from the first log row instead: s = 0.25 in every evolvable and s = v run, 0 in the s = 0 control,
+    spread 0 everywhere [M.X.founders].
+- **Disclosure.** A 1200-step smoke (one seed, _smk, about 15 generations) already showed both the spread (0.23 vs
+  0.03) and the illness (0.258 vs 0.203) falling with the SD, and the priors were written after it. P-1 and P-3 are
+  mainly manipulation checks. P-2 tests, on 10 fresh seeds and 100 generations, a direction already seen on one
+  smoke seed.
+
+| ID | Prediction | Result [95% CI], seeds > 0 | Prior | Verdict |
+|---|---|---|---|---|
+| **P-1 (primary)** | spread: SD 0.1 − SD 0.01 > 0 | +0.198 [+0.180, +0.216], 10/10 [M.contrasts.P-1] | 0.95 | HIT |
+| **P-2 (primary)** | illness: SD 0.1 − SD 0.01 > 0 | +0.077 [+0.071, +0.084], 10/10 [M.contrasts.P-2] | 0.75 | HIT |
+| P-3 | spread: SD 0.03 − SD 0.01 > 0 | +0.025 [+0.024, +0.026], 10/10 [M.contrasts.P-3] | 0.8 | HIT |
+| P-4 | mean s at SD 0.01 within 0.08 of 0.25 | 0.250 [0.248, 0.253] [M.contrasts.P-4] | 0.8 | HIT |
+
+| Mutation SD on s | 0.1 | 0.03 | 0.01 | s fixed 0.25 | s fixed 0 |
+|---|---|---|---|---|---|
+| mean s, last row | 0.248 | 0.252 | 0.250 | – | – |
+| within-population SD of s (late half) | 0.230 | 0.057 | 0.032 | 0 by construction | 0 by construction |
+| illness | 0.246 | 0.188 | 0.169 | 0.163 | 0.298 |
+| share of the s = 0 → s = v gap closed (exploratory) | 39% | 81% | 95% | 100% by definition | 0% by definition |
+
+Values: [M.cells.end_s.*, M.cells.s_sd_late.*, M.cells.ill.*, M.gap_share_exploratory.*].
+
+**Reading.**
+- **The SD is the manipulated variable; the spread is the presumed mediator.** Within the SD 0.1 arm the two go
+  together across seeds (r = 0.94, 10 seeds [M.X.r_ssd_ill_within]), which matches addendum B's direct measure of
+  spread load (B-1).
+- **At SD 0.1 the spread is not at equilibrium after 100 generations.**
+  - Mean within-population spread by 10-generation bin rises from 0 to about 0.30 by generations 20–50, then declines
+    slowly [M.X.traj_m10].
+  - Late-half slope: −0.013 per 10 generations [M.X.late_slope_m10], negative in 10 of 10 seeds. The last row is
+    0.20 [M.X.last_row_s_sd_m10].
+  - The main study's sd4v follows the same course [M.X.traj_main].
+  - At SD 0.01 the spread is flat at 0.03 from generation 20 on [M.X.traj_m01]. So selection does trim the spread at
+    SD 0.1, but slowly. Within 100 generations the mutational supply keeps it wide.
+  - Illness at SD 0.1 is also still falling: late-half slope −0.004 per 10 generations [M.X.late_slope_ill_m10],
+    10/10 seeds. P-2 and the gap shares are therefore 100-generation snapshots of a declining load.
+- **SD 0.01 removes most, not all, of the load:** illness is 0.006 above s fixed at v, [+0.004, +0.009], 9/10
+  [M.X.m01_minus_fv_ill].
+- **Comparison with the main study (unpaired, different founders and seeds).**
+  - At SD 0.1 the calibrated-founder population ends close to the main study's evolved k = 4 population: spread −0.030
+    [−0.093, +0.016] and illness −0.005 [−0.018, +0.006] relative to it [M.X.xbatch_s_sd, M.X.xbatch_ill].
+  - The two batches' s = v controls already differ by +0.004 [+0.001, +0.007] [M.X.xbatch_ill_fv], about as much
+    as the illness difference, so this unpaired comparison cannot resolve differences of that size.
+  - So starting calibrated does not remove the load. But this does not test whether the founders-0 population's
+    spread, which includes one very spread seed (§4.2), is equally mutation-driven.
+- **Overall:** this supports the hypothesis that the §4.2 shortfall is mostly mutation load. The founders-0
+  population was not re-run at lower mutation SD, and neither were k = 2, k = 8 or the static field.
+
 ## 6. Limitations
 
 - One model, one drift speed and direction, one map redraw period. 10 seeds per main cell.
+- Version 2 (§5d) has the following limits:
+  - It starts from calibrated founders, uses k = 4 with drift only, and has 10 seeds.
+  - At SD 0.1 the spread and the illness are both still declining at generation 100, so the long-run load is
+    unknown.
+  - Its priors were written after a smoke run.
 - The locus is a single scalar shift of the whole food percept, the simplest form of extrapolation. Nothing here
   shows that a learned or neural extrapolator would evolve.
 - The food percept is a fixed map of cell-type signs with no spatial correlation and no amounts (§2). A delay
@@ -363,10 +462,13 @@ moderate: an artificial-life demonstration, not a new principle.
 `repro/`: the simulator at the frozen commit (`sim/`, with the addendum B copies `j2b5.py` and `sim2_b5.py`), the
 founder population, and the run outputs (`log.csv`, `diag.csv`, `config.json` each): the 100 main runs, the 200
 addendum A runs and the 40 addendum B runs in `runs/j2live/`, and the 60 exploratory Intel runs in
-`runs/xclass_intel1/`. The frozen scorers (`b1_score.py`, `b1a_score.py`, `b1b_score.py`, with `readout_guard.py`),
-the post-scoring scripts (`analysis/`) and `reproduce_numbers.py`. `prereg/`: the three pre-registrations (batch 1,
-addendum A, addendum B) with their hash files and results notes, the run-to-host list, and the batch 1 deviations
-note (which concerns a different part of batch 1, not this paper).
+`runs/xclass_intel1/`, plus version 2's 50 batch 16 runs in `runs/j2live/*_b16s*` with the launcher `sim/j2b8.py`
+and `sim/cfg_guard.py`. The frozen scorers (`b1_score.py`, `b1a_score.py`, `b1b_score.py`, `b16_score.py`, with
+`readout_guard.py`) and the manipulation check `mancheck.py`, the post-scoring scripts (`analysis/`, including
+`b16_extra.py`) and `reproduce_numbers.py`. `prereg/`: the four pre-registrations (batch 1, addendum A, addendum B,
+batch 16) with their hash files and results notes; batch 16's deviations note, manipulation-check spec and smoke
+evidence (`b16_smoke/`); the prereg checklist; the run-to-host list; the timeline; and the batch 1 deviations note
+(which concerns a different part of batch 1, not this paper).
 
 ## References
 

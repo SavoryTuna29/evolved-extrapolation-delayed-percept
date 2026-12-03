@@ -9,7 +9,7 @@ Anthropic was not involved in this work and does not endorse it; 'Claude' names 
 - `paper.md` / `paper.pdf`: the paper. `figs/`: its figures (made by `repro/reproduce_numbers.py --figs`).
 - `repro/`: the simulator at the frozen commit, the founder population, the run outputs, the frozen scorers, the
   post-scoring script and `reproduce_numbers.py` (prints every number in the paper; numpy, matplotlib for figures).
-- `prereg/`: the three pre-registrations (batch 1, the k = 8 addendum A, the fixed-s addendum B) with their hashes and
+- `prereg/`: the four pre-registrations (version 2 adds batch 16, §5d) (batch 1, the k = 8 addendum A, the fixed-s addendum B) with their hashes and
   results notes, the addendum B deviations note, the run-to-host list, and the batch 1 deviations note (it concerns
   another part of batch 1, not this paper).
 - `reviews/`: the literature check, the red-team review(s) and responses.

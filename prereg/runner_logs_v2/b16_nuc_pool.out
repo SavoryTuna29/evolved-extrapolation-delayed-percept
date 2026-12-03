@@ -1,0 +1,3 @@
+03:59:54 remote pool start: 10 jobs 
+03:59:57 checkout sync nucbox b14a08b6 want b14a08b6 OK
+03:59:57 start sd4v_s25m10_b16s8 cpu on nucbox (free 10.6 GB) commit b14a08b6  threads=1

@@ -1,0 +1,14 @@
+PASS field mut_mask == [['traits', [4], 0.1], ['hebb2', [0, 0, 5], 0.05], ['w2i', [0, 5], 0.05], ['hebb2', [2, 0, 5], 0.5], ['hebb2', [2, 10, 5], 0.1], ['hebb2', [3, 0, 0], 0.05], ['hebb2', [3, 1, 0], 0.05], ['hebb2', [3, 2, 0], 0.05], ['hebb2', [3, 3, 0], 0.05], ['hebb2', [3, 4, 0], 0.05], ['hebb2', [3, 5, 0], 0.05], ['hebb2', [3, 6, 0], 0.05], ['hebb2', [3, 7, 0], 0.05], ['hebb2', [3, 8, 0], 0.05], ['hebb2', [3, 9, 0], 0.05], ['hebb2', [3, 10, 0], 0.05], ['hebb2', [3, 11, 0], 0.05], ['hebb2', [3, 12, 0], 0.05], ['hebb2', [3, 13, 0], 0.05], ['hebb2', [3, 14, 0], 0.05], ['hebb2', [3, 15, 0], 0.05]] in all 1 sd4v_s25m10 runs 
+PASS field mut_mask == [['traits', [4], 0.1], ['hebb2', [0, 0, 5], 0.05], ['w2i', [0, 5], 0.05], ['hebb2', [2, 0, 5], 0.5], ['hebb2', [2, 10, 5], 0.01], ['hebb2', [3, 0, 0], 0.05], ['hebb2', [3, 1, 0], 0.05], ['hebb2', [3, 2, 0], 0.05], ['hebb2', [3, 3, 0], 0.05], ['hebb2', [3, 4, 0], 0.05], ['hebb2', [3, 5, 0], 0.05], ['hebb2', [3, 6, 0], 0.05], ['hebb2', [3, 7, 0], 0.05], ['hebb2', [3, 8, 0], 0.05], ['hebb2', [3, 9, 0], 0.05], ['hebb2', [3, 10, 0], 0.05], ['hebb2', [3, 11, 0], 0.05], ['hebb2', [3, 12, 0], 0.05], ['hebb2', [3, 13, 0], 0.05], ['hebb2', [3, 14, 0], 0.05], ['hebb2', [3, 15, 0], 0.05]] in all 1 sd4v_s25m01 runs 
+PASS field sd_k == 4 in all 1 sd4v_s25m10 runs 
+PASS field sd_k == 4 in all 1 sd4v_s25m01 runs 
+PASS field sd_k == 4 in all 1 sd4v_fv runs 
+PASS field sd_drift == 4 in all 1 sd4v_s25m10 runs 
+PASS field sd_drift == 4 in all 1 sd4v_s25m01 runs 
+PASS field sd_drift == 4 in all 1 sd4v_fv runs 
+PASS field sd_gene == True in all 1 sd4v_s25m10 runs 
+PASS field sd_gene == True in all 1 sd4v_s25m01 runs 
+PASS field sd_gene == True in all 1 sd4v_fv runs 
+PASS sd4v_s25m10 vs sd4v_s25m01: 1 paired runs, byte-identical: 0 (allowed 0%) 
+PASS sd4v_s25m10 vs sd4v_fv: 1 paired runs, byte-identical: 0 (allowed 0%) 
+MANIPULATION CHECK PASSED
