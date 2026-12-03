@@ -1,0 +1,10 @@
+32b6a23226914db72840eecd6f77a954d0380daa35ea99997fde8d8f1d1aba74  designs/b1b_fixed_s_controls.md
+6330532e5be48524138c36da125862b513ad14baabbd91099ed1367ae24f2a53  b1b_score.py
+c5386d703bc15e3dc19311ea81ef54045856b9a70776729f8c4d88cf1749867e  b1_score.py
+10107bb356ee6fc923250c1eb835b20c1044dc3ace92ac6498031e9902eaa90a  readout_guard.py
+0078a8ac17371f3619e9d2fd4a377b6928e6207042e39236f560d2f8612d30b0  j2b5.py
+10c0f370891a621020d665e252b61183100db544e5c438cad0e0e3ff9b8f74d0  sim2_b5.py
+032cfb5a8d11975e9319c7b60933f6b860438a2a5bfe0df057b210a7d74c07a9  runs/b1b_queue.json
+be429b5eb8a46d9bc3ba1deb279a107e4364ed594df92126586c03b189fc0c90  runs/b1b_queue_pit.json
+90ee3831ded1eeaf8b4d2881c7e5d99982133d0b95a51f2ffca8474ae18c313a  runs/b1b_queue_pool.json
+# code commit cf49986; frozen by the commit that adds this file, before any addendum B run (date at hashing: 20:14:04)

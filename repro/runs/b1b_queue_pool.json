@@ -1,0 +1,698 @@
+[
+{
+"out": "sd4s_f0_b1s0",
+"script": "j2b5.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"nucbox",
+"laptop",
+"pit"
+],
+"args": [
+"--arm",
+"sd4s_f0",
+"--tag",
+"_b1s0",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4s_f0_b1s2",
+"script": "j2b5.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"nucbox",
+"laptop",
+"pit"
+],
+"args": [
+"--arm",
+"sd4s_f0",
+"--tag",
+"_b1s2",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4s_f0_b1s4",
+"script": "j2b5.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"nucbox",
+"laptop",
+"pit"
+],
+"args": [
+"--arm",
+"sd4s_f0",
+"--tag",
+"_b1s4",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4s_f0_b1s5",
+"script": "j2b5.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"nucbox",
+"laptop",
+"pit"
+],
+"args": [
+"--arm",
+"sd4s_f0",
+"--tag",
+"_b1s5",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4s_f0_b1s7",
+"script": "j2b5.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"nucbox",
+"laptop",
+"pit"
+],
+"args": [
+"--arm",
+"sd4s_f0",
+"--tag",
+"_b1s7",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd4s_f0_b1s9",
+"script": "j2b5.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"nucbox",
+"laptop",
+"pit"
+],
+"args": [
+"--arm",
+"sd4s_f0",
+"--tag",
+"_b1s9",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd2s_f0_b1s0",
+"script": "j2b5.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"nucbox",
+"laptop",
+"pit"
+],
+"args": [
+"--arm",
+"sd2s_f0",
+"--tag",
+"_b1s0",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd2s_f0_b1s2",
+"script": "j2b5.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"nucbox",
+"laptop",
+"pit"
+],
+"args": [
+"--arm",
+"sd2s_f0",
+"--tag",
+"_b1s2",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd2s_f0_b1s4",
+"script": "j2b5.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"nucbox",
+"laptop",
+"pit"
+],
+"args": [
+"--arm",
+"sd2s_f0",
+"--tag",
+"_b1s4",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd2s_f0_b1s5",
+"script": "j2b5.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"nucbox",
+"laptop",
+"pit"
+],
+"args": [
+"--arm",
+"sd2s_f0",
+"--tag",
+"_b1s5",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd2s_f0_b1s7",
+"script": "j2b5.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"nucbox",
+"laptop",
+"pit"
+],
+"args": [
+"--arm",
+"sd2s_f0",
+"--tag",
+"_b1s7",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd2s_f0_b1s9",
+"script": "j2b5.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"nucbox",
+"laptop",
+"pit"
+],
+"args": [
+"--arm",
+"sd2s_f0",
+"--tag",
+"_b1s9",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd2v_f0_b1s0",
+"script": "j2b5.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"nucbox",
+"laptop",
+"pit"
+],
+"args": [
+"--arm",
+"sd2v_f0",
+"--tag",
+"_b1s0",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd2v_f0_b1s2",
+"script": "j2b5.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"nucbox",
+"laptop",
+"pit"
+],
+"args": [
+"--arm",
+"sd2v_f0",
+"--tag",
+"_b1s2",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd2v_f0_b1s4",
+"script": "j2b5.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"nucbox",
+"laptop",
+"pit"
+],
+"args": [
+"--arm",
+"sd2v_f0",
+"--tag",
+"_b1s4",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd2v_f0_b1s5",
+"script": "j2b5.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"nucbox",
+"laptop",
+"pit"
+],
+"args": [
+"--arm",
+"sd2v_f0",
+"--tag",
+"_b1s5",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd2v_f0_b1s7",
+"script": "j2b5.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"nucbox",
+"laptop",
+"pit"
+],
+"args": [
+"--arm",
+"sd2v_f0",
+"--tag",
+"_b1s7",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd2v_f0_b1s9",
+"script": "j2b5.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"nucbox",
+"laptop",
+"pit"
+],
+"args": [
+"--arm",
+"sd2v_f0",
+"--tag",
+"_b1s9",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd2v_fv_b1s0",
+"script": "j2b5.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"nucbox",
+"laptop",
+"pit"
+],
+"args": [
+"--arm",
+"sd2v_fv",
+"--tag",
+"_b1s0",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd2v_fv_b1s2",
+"script": "j2b5.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"nucbox",
+"laptop",
+"pit"
+],
+"args": [
+"--arm",
+"sd2v_fv",
+"--tag",
+"_b1s2",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd2v_fv_b1s4",
+"script": "j2b5.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"nucbox",
+"laptop",
+"pit"
+],
+"args": [
+"--arm",
+"sd2v_fv",
+"--tag",
+"_b1s4",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd2v_fv_b1s5",
+"script": "j2b5.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"nucbox",
+"laptop",
+"pit"
+],
+"args": [
+"--arm",
+"sd2v_fv",
+"--tag",
+"_b1s5",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd2v_fv_b1s7",
+"script": "j2b5.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"nucbox",
+"laptop",
+"pit"
+],
+"args": [
+"--arm",
+"sd2v_fv",
+"--tag",
+"_b1s7",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+},
+{
+"out": "sd2v_fv_b1s9",
+"script": "j2b5.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"nucbox",
+"laptop",
+"pit"
+],
+"args": [
+"--arm",
+"sd2v_fv",
+"--tag",
+"_b1s9",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+}
+]
